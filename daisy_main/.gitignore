@@ -1,0 +1,14 @@
+# Android build output
+out/
+*.pyc
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Replit system (not part of device tree)
+.cache/
+.local/
+.agents/
+.replit
+.replitignore
